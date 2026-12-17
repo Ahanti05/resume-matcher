@@ -1,0 +1,18 @@
+Software Engineering Intern - Frontend (Summer)
+Location: Remote / Hybrid
+
+About the Role:
+We are looking for a curious Computer Science student to join our product engineering team for a 12-week software developer internship. You will collaborate closely with designers and senior engineers to build accessible, responsive web interfaces.
+
+What You Will Do:
+- Build reusable UI components in React and TypeScript with modern CSS and Tailwind CSS.
+- Integrate frontend views with REST APIs and GraphQL endpoints.
+- Write unit tests using Jest or Vitest and participate in peer code reviews.
+- Improve page performance, state management with Redux, and Figma-to-code fidelity.
+
+Qualifications:
+- Pursuing a B.S. or M.S. in Computer Science or related field.
+- Solid foundation in JavaScript (ES6), TypeScript, HTML5, and CSS3.
+- Experience with React.js or Next.js from coursework or personal projects.
+- Familiarity with Git, GitHub, Figma, and Agile team workflows.
+- Strong written communication and problem-solving skills.

@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite
+*.sqlite3
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+coverage/
+
+# Environment variables & Firebase secrets
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+*firebase-adminsdk*.json
+serviceAccountKey.json
+service-account*.json
+secrets/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Extra env files and logs
+.env.*
+!.env.example
+*.log

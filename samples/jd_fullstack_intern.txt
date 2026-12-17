@@ -1,0 +1,17 @@
+Full-Stack Cloud Engineering Intern
+Location: Seattle, WA
+
+Role Summary:
+We are hiring a Full-Stack Engineering Intern to build internal developer dashboards and cloud-backed automation tools.
+
+Key Responsibilities:
+- Build full-stack web features using React, Node.js, Express.js, and TypeScript.
+- Store application data in MongoDB or PostgreSQL and deploy services on AWS or GCP.
+- Implement authentication flows using OAuth / JWT and real-time updates with WebSockets.
+- Package applications with Docker and ship changes through Agile sprints and CI/CD.
+
+Minimum Qualifications:
+- Studying Computer Science, Computer Engineering, or equivalent practical experience.
+- Experience with JavaScript, TypeScript, Node.js, and React.
+- Familiarity with Git version control, REST APIs, and debugging distributed issues.
+- Strong teamwork and communication skills.

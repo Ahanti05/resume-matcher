@@ -1,0 +1,18 @@
+Backend Software Developer Intern
+Location: Austin, TX (Hybrid)
+
+Overview:
+Join our platform infrastructure team as a Backend Engineering Intern. You will design, test, and ship reliable API services that power core customer workflows.
+
+Responsibilities:
+- Develop clean, well-typed backend services in Python using FastAPI or Django.
+- Design relational database schemas and optimize queries in PostgreSQL and Redis.
+- Containerize services with Docker and help maintain CI/CD pipelines using GitHub Actions.
+- Write automated unit tests with pytest and contribute to technical documentation.
+
+Requirements:
+- Currently enrolled in a Bachelor's or Master's program in Computer Science or Software Engineering.
+- Proficiency in Python and SQL, plus solid understanding of Data Structures and Algorithms and OOP.
+- Experience building RESTful APIs and working with Linux environments.
+- Bonus: familiarity with AWS, Kubernetes, or microservices architecture.
+- Proactive ownership mindset and clear collaboration across engineering teams.
