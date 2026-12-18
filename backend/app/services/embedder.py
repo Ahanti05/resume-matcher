@@ -14,9 +14,14 @@ class EmbedderProtocol(Protocol):
 
 
 class SentenceTransformerEmbedder:
-    """Wrapper around sentence-transformers loaded once at app startup."""
+    """Runs the all-MiniLM-L6-v2 sentence-transformers model through ONNX (fastembed).
+
+    Loaded once at app startup. Uses much less memory than PyTorch.
+    """
 
     def __init__(self, model_name: str = "all-MiniLM-L6-v2") -> None:
+        if "/" not in model_name:
+            model_name = f"sentence-transformers/{model_name}"
         self.model_name = model_name
         self._model = None
 
@@ -26,21 +31,20 @@ class SentenceTransformerEmbedder:
 
     def load(self) -> None:
         if self._model is None:
-            from sentence_transformers import SentenceTransformer
+            from fastembed import TextEmbedding
 
-            self._model = SentenceTransformer(self.model_name)
+            self._model = TextEmbedding(model_name=self.model_name)
 
     def cosine_similarity(self, text_a: str, text_b: str) -> float:
         if self._model is None:
             self.load()
 
-        embeddings = self._model.encode(
-            [text_a, text_b],
-            normalize_embeddings=True,
-            convert_to_numpy=True,
-            show_progress_bar=False,
-        )
-        vec_a = embeddings[0]
-        vec_b = embeddings[1]
-        raw_sim = float(np.dot(vec_a, vec_b))
+        vec_a, vec_b = [
+            np.asarray(v, dtype=np.float32)
+            for v in self._model.embed([text_a, text_b])
+        ]
+        norm = np.linalg.norm(vec_a) * np.linalg.norm(vec_b)
+        if norm == 0:
+            return 0.0
+        raw_sim = float(np.dot(vec_a, vec_b) / norm)
         return float(np.clip(raw_sim, 0.0, 1.0))
