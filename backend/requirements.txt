@@ -13,3 +13,4 @@ numpy
 pytest==8.3.4
 httpx==0.28.1
 reportlab==4.2.5
+psycopg2-binary
