@@ -3,6 +3,10 @@
 An honest, transparent resume-to-job-description matcher built for students applying to software developer internships. Upload a text-based PDF resume and paste a target job description to inspect your match score, matched and missing JD keywords, semantic similarity, and rule-based improvement tips—processed strictly in memory.
 
 ---
+**Live demo:** https://resume-matcher-beta-six.vercel.app
+**API docs:** https://resume-matcher-ot2l.onrender.com/docs
+
+> The first request can take about 30 to 60 seconds, because the free server sleeps when unused.
 
 ## Screenshots
 
